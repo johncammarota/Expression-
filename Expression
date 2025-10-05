@@ -1,0 +1,8 @@
+body { cursor: url('https://cur.cursors-4u.net/cursor.png'), auto; }
+body {
+  background-image: url('https://i.imgur.com/your-stars.gif');
+  background-size: auto;
+  background-repeat: repeat;
+}
+
+.panel { border: 3px double var(--accent); border-radius: 0; }
